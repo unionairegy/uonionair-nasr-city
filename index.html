@@ -31,266 +31,350 @@
   
   <!-- JSON-LD Full Local Business & Schema Graph -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "HomeAndConstructionBusiness",
-        "@id": "https://unionaire-center.maintenance-eg.net/#business",
-        "name": "Unionaire center - مركز صيانة يونيون اير",
-        "alternateName": [
-          "مركز صيانة يونيون اير القاهرة",
-          "مركز صيانة يونيون اير الجيزة",
-          "Unionaire Maintenance Center Cairo & Giza"
-        ],
-        "url": "https://unionaire-center.maintenance-eg.net/",
-        "telephone": "+201130154926",
-        "priceRange": "$$",
-        "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=80",
-        "hasMap": "https://www.google.com/maps?cid=4709880036881103709",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Cairo",
-          "addressRegion": "Cairo & Giza Governorates",
-          "addressCountry": "EG"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 30.0755286,
-          "longitude": 31.3465753
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday",
-              "Sunday"
-            ],
-            "opens": "09:00",
-            "closes": "01:00"
-          }
-        ],
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ],
-        "sameAs": [
-          "https://www.crunchbase.com/organization/unionaire-center-مركز-صيانة-يونيون-اير",
-          "https://x.com/unionairecenter",
-          "https://www.facebook.com/unionairecenter/",
-          "https://www.linkedin.com/company/unionairecenter/",
-          "https://www.trustpilot.com/review/unionaire-center.maintenance-eg.net",
-          "https://www.openstreetmap.org/node/14304767340",
-          "https://wikimapia.org/#lang=en&lat=30.075258&lon=31.346323&z=21&m=w&show=/43679992/ar/Unionaire-center-%D9%85%D8%B1%D9%83%D8%B2-%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D9%88%D9%86-%D8%A7%D9%8A%D8%B1",
-          "https://mapcreator.here.com/place:vUqQW17ti7mYhbej/?l=30.0754,31.3467,20,normal",
-          "https://www.bing.com/maps/search?ss=id.ypid%3AYNB30EDD3CA42A75B8",
-          "https://github.com/Unionaire-Center"
-        ],
-        "description": "مركز صيانة يونيون اير في القاهرة والجيزة. نقدم خدمات الإصلاح والصيانة المنزلية للغسالات والثلاجات والديب فريزر والتكييفات والبوتاجازات والميكروويف والسخانات والشاشات بقطع غيار مطابقة."
+  
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://unionaire-center.maintenance-eg.net/#business",
+      "name": "Unionaire center - مركز صيانة يونيون اير",
+      "alternateName": [
+        "مركز صيانة يونيون اير القاهرة",
+        "مركز صيانة يونيون اير الجيزة",
+        "Unionaire Maintenance Center Cairo & Giza"
+      ],
+      "url": "https://unionaire-center.maintenance-eg.net/",
+      "telephone": "+201130154926",
+      "priceRange": "$$",
+      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=80",
+      "hasMap": "https://www.google.com/maps?cid=4709880036881103709",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cairo",
+        "addressRegion": "Cairo & Giza Governorates",
+        "addressCountry": "EG"
       },
-      {
-        "@type": "Service",
-        "@id": "https://unionaire-center.maintenance-eg.net/#service-washing-machines",
-        "name": "صيانة غسالات يونيون اير",
-        "serviceType": "إصلاح وصيانة غسالات الملابس",
-        "description": "فحص وإصلاح غسالات يونيون اير الأوتوماتيك والفوق أوتوماتيك بالمنزل ومعالجة أعطال سحب وطرد المياه والعصر وكارتة التشغيل.",
-        "provider": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ]
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.0755286,
+        "longitude": 31.3465753
       },
-      {
-        "@type": "Service",
-        "@id": "https://unionaire-center.maintenance-eg.net/#service-refrigerators",
-        "name": "صيانة ثلاجات وديب فريزر يونيون اير",
-        "serviceType": "إصلاح وصيانة الثلاجات والديب فريزر",
-        "description": "فحص دوائر التبريد والنوفروست وشحن الفريون ومعالجة ضعف التبريد وتراكم الثلج وتسريب المياه بالمنزل.",
-        "provider": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://unionaire-center.maintenance-eg.net/#service-air-conditioners",
-        "name": "صيانة تكييفات يونيون اير",
-        "serviceType": "إصلاح وصيانة أجهزة التكييف",
-        "description": "صيانة تكييفات يونيون اير سبليت وميجافاي ومعالجة ضعف التبريد وتسريب المياه من الوحدة الداخلية وشحن الفريون.",
-        "provider": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://unionaire-center.maintenance-eg.net/#service-cookers",
-        "name": "صيانة بوتاجازات وأفران يونيون اير",
-        "serviceType": "إصلاح وصيانة البوتاجازات والأفران",
-        "description": "فحص أنظمة الأمان وتسليك الفواني ومعالجة ضعف الشعلات وأعطال الإشعال الذاتي والفرن بالمنزل.",
-        "provider": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://unionaire-center.maintenance-eg.net/#service-microwaves",
-        "name": "صيانة ميكروويف يونيون اير",
-        "serviceType": "إصلاح وصيانة أجهزة الميكروويف",
-        "description": "فحص وإصلاح أعطال التسخين والصينية الدوارة ولوحة التحكم لجميع موديلات ميكروويف يونيون اير.",
-        "provider": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://unionaire-center.maintenance-eg.net/#service-heaters-screens",
-        "name": "صيانة سخانات وشاشات يونيون اير",
-        "serviceType": "إصلاح وصيانة السخانات والشاشات",
-        "description": "فحص دوائر الإشعال لسخانات الغاز وصيانة الهيتر للسخانات الكهربائية وإصلاح أعطال الإضاءة والباور للشاشات.",
-        "provider": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "محافظة القاهرة"},
-          {"@type": "AdministrativeArea", "name": "محافظة الجيزة"}
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://unionaire-center.maintenance-eg.net/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "كيف أحجز زيارة صيانة منزلية لأجهزة يونيون اير؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "اتصل على 01130154926 أو أرسل نموذج طلب الصيانة في الصفحة، وسيتواصل معك فريق التنسيق لتأكيد الموعد حسب عنوانك وتوافر الفنيين."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما الأجهزة التي تشملها خدمة الصيانة المنزلية؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نستقبل بلاغات غسالات وثلاجات وديب فريزر وتكييفات وبوتاجازات وميكروويف وسخانات وشاشات يونيون اير، ويحدد نوع التدخل بعد معرفة الموديل وفحص العطل."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل تغطي الزيارات المنزلية مختلف مناطق القاهرة والجيزة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نعم، نستقبل البلاغات من أحياء ومناطق القاهرة والجيزة، ويؤكد توافر الزيارة وموعد الوصول حسب العنوان."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل يتم الإصلاح داخل المنزل بدون نقل الجهاز؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نعم، تتم المعاينة والفحص واستبدال قطع الغيار التالفة في المنزل قدر الإمكان دون نقل الجهاز، ويتفق مع العميل على الإجراء المناسب بعد الفحص."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "كم يستغرق وصول الفني بعد تسجيل البلاغ؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "يحدد الموعد بالتنسيق معك حسب موقعك وتوافر الفنيين، وغالبا ما تكون الزيارات خلال نفس اليوم أو خلال 24 ساعة حسب الجاهزية."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما مواعيد استقبال بلاغات الصيانة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نستقبل البلاغات يوميا من الساعة 9 صباحا حتى الساعة 1 صباحا، ويرتب موعد الزيارة حسب المتاح."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "كيف أعرف تكلفة الفحص والإصلاح؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "استفسر عن رسوم المعاينة عند الحجز، وتحدد تكلفة الإصلاح والقطع المطلوبة بعد فحص الجهاز ويتفق عليها قبل بدء التنفيذ."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما الذي يستلمه العميل بعد إتمام الإصلاح؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "يحصل العميل على فاتورة وتقرير فحص مكتوب يوضح الأعمال المنفذة والقطع المستبدلة، مع تسليم القطع القديمة التالفة عند طلبها."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما البيانات المطلوبة عند تسجيل بلاغ صيانة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "اذكر الاسم ورقم الهاتف والعنوان بالتفصيل ونوع الجهاز والموديل إن أمكن ووصف العطل لتوجيه الفني المناسب."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "كيف أتصرف بأمان قبل وصول الفني؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "افصل الكهرباء أو مصدر الطاقة عن الجهاز المعطل إذا لاحظت سخونة أو تسربا أو صوتا غير طبيعي، وتجنب تكرار التشغيل لحين الفحص."
-            }
-          }
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://unionaire-center.maintenance-eg.net/#website",
-        "url": "https://unionaire-center.maintenance-eg.net/",
-        "name": "Unionaire center - مركز صيانة يونيون اير",
-        "inLanguage": "ar-EG",
-        "publisher": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "01:00"
         }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://unionaire-center.maintenance-eg.net/#webpage",
-        "url": "https://unionaire-center.maintenance-eg.net/",
-        "name": "صيانة يونيون اير القاهرة والجيزة",
-        "inLanguage": "ar-EG",
-        "isPartOf": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#website"
+      ],
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
         },
-        "about": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
-        },
-        "mainEntity": {
-          "@id": "https://unionaire-center.maintenance-eg.net/#business"
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
         }
+      ],
+      "sameAs": [
+        "https://www.crunchbase.com/organization/unionaire-center-مركز-صيانة-يونيون-اير",
+        "https://x.com/unionairecenter",
+        "https://www.facebook.com/unionairecenter/",
+        "https://www.linkedin.com/company/unionairecenter/",
+        "https://www.trustpilot.com/review/unionaire-center.maintenance-eg.net",
+        "https://www.openstreetmap.org/node/14304767340",
+        "https://wikimapia.org/#lang=en&lat=30.075258&lon=31.346323&z=21&m=w&show=/43679992/ar/Unionaire-center-%D9%85%D8%B1%D9%83%D8%B2-%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D9%88%D9%86-%D8%A7%D9%8A%D8%B1",
+        "https://mapcreator.here.com/place:vUqQW17ti7mYhbej/?l=30.0754,31.3467,20,normal",
+        "https://www.bing.com/maps/search?ss=id.ypid%3AYNB30EDD3CA42A75B8",
+        "https://github.com/Unionaire-Center"
+      ],
+      "description": "مركز صيانة يونيون اير في القاهرة والجيزة. نقدم خدمات الإصلاح والصيانة المنزلية للغسالات والثلاجات والديب فريزر والتكييفات والبوتاجازات والميكروويف والسخانات والشاشات بقطع غيار مطابقة."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire-center.maintenance-eg.net/#service-washing-machines",
+      "name": "صيانة غسالات يونيون اير",
+      "serviceType": "إصلاح وصيانة غسالات الملابس",
+      "description": "فحص وإصلاح غسالات يونيون اير الأوتوماتيك والفوق أوتوماتيك بالمنزل ومعالجة أعطال سحب وطرد المياه والعصر وكارتة التشغيل.",
+      "provider": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire-center.maintenance-eg.net/#service-refrigerators",
+      "name": "صيانة ثلاجات وديب فريزر يونيون اير",
+      "serviceType": "إصلاح وصيانة الثلاجات والديب فريزر",
+      "description": "فحص دوائر التبريد والنوفروست وشحن الفريون ومعالجة ضعف التبريد وتراكم الثلج وتسريب المياه بالمنزل.",
+      "provider": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire-center.maintenance-eg.net/#service-air-conditioners",
+      "name": "صيانة تكييفات يونيون اير",
+      "serviceType": "إصلاح وصيانة أجهزة التكييف",
+      "description": "صيانة تكييفات يونيون اير سبليت وميجافاي ومعالجة ضعف التبريد وتسريب المياه من الوحدة الداخلية وشحن الفريون.",
+      "provider": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire-center.maintenance-eg.net/#service-cookers",
+      "name": "صيانة بوتاجازات وأفران يونيون اير",
+      "serviceType": "إصلاح وصيانة البوتاجازات والأفران",
+      "description": "فحص أنظمة الأمان وتسليك الفواني ومعالجة ضعف الشعلات وأعطال الإشعال الذاتي والفرن بالمنزل.",
+      "provider": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire-center.maintenance-eg.net/#service-microwaves",
+      "name": "صيانة ميكروويف يونيون اير",
+      "serviceType": "إصلاح وصيانة أجهزة الميكروويف",
+      "description": "فحص وإصلاح أعطال التسخين والصينية الدوارة ولوحة التحكم لجميع موديلات ميكروويف يونيون اير.",
+      "provider": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire-center.maintenance-eg.net/#service-heaters-screens",
+      "name": "صيانة سخانات وشاشات يونيون اير",
+      "serviceType": "إصلاح وصيانة السخانات والشاشات",
+      "description": "فحص دوائر الإشعال لسخانات الغاز وصيانة الهيتر للسخانات الكهربائية وإصلاح أعطال الإضاءة والباور للشاشات.",
+      "provider": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة القاهرة"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "محافظة الجيزة"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://unionaire-center.maintenance-eg.net/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كيف أحجز صيانة منزلية لأجهزة يونيون اير في القاهرة أو الجيزة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اتصل على 01130154926 أو أرسل رسالة واتساب إلى 01156174546، أو استخدم نموذج الحجز في الصفحة. اذكر نوع الجهاز والموديل والمنطقة ووصف العطل، وسيتم التواصل معك لمراجعة الطلب وتأكيد الموعد وفق توافر الفنيين."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الأجهزة التي يمكن طلب فحصها وصيانتها؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تستقبل الصفحة طلبات فحص الغسالات والثلاجات والديب فريزر والتكييفات والبوتاجازات والأفران والميكروويف والسخانات والشاشات من يونيون اير. يحدد نطاق الإصلاح بعد معرفة موديل الجهاز وطبيعة المشكلة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تتوفر خدمة صيانة يونيون اير في جميع مناطق القاهرة والجيزة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نستقبل طلبات من مناطق وأحياء القاهرة والجيزة، لكن توافر الزيارة يختلف حسب العنوان وجدول الفنيين. أرسل اسم المنطقة والشارع عند الحجز لتأكيد إمكانية الخدمة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن إصلاح جهاز يونيون اير في المنزل دون نقله؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تتم المعاينة والتشخيص في المنزل، ويمكن تنفيذ الإصلاح بالموقع عندما تسمح طبيعة العطل وتوافر الجزء المطلوب بذلك. إذا احتاجت الحالة إلى إجراء خارج المنزل، يتم توضيح ذلك للعميل قبل اتخاذ أي خطوة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم يستغرق وصول فني الصيانة بعد تسجيل البلاغ؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يتم تحديد موعد الزيارة بالتنسيق مع العميل وفق المنطقة وجدول الفنيين. لا يمكن ضمان الوصول في نفس اليوم أو خلال مدة ثابتة قبل مراجعة العنوان وتأكيد الموعد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما مواعيد استقبال طلبات الصيانة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "توضح الصفحة استقبال البلاغات يوميًا من الساعة 9 صباحًا حتى 1 صباحًا. أما موعد الزيارة الفعلية فيتم تأكيده عند التنسيق حسب توافر الفنيين."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يتم تحديد تكلفة فحص وإصلاح جهاز يونيون اير؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تختلف التكلفة حسب نوع الجهاز والموديل والعطل والأجزاء المطلوبة. يُنصح بالاستفسار عن رسوم المعاينة، وطلب شرح تكلفة الإصلاح والقطع قبل الموافقة على بدء العمل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أحصل على تقرير أو فاتورة بعد إتمام الإصلاح؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بحسب إجراءات الخدمة الموضحة في الصفحة، يستلم العميل فاتورة وتقرير فحص يوضح الأعمال المنفذة والقطع التي تم استبدالها. اطلب توضيح تفاصيل المستندات عند تأكيد الحجز."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما المعلومات المطلوبة عند تسجيل بلاغ صيانة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "جهّز الاسم ورقم الهاتف والعنوان بالتفصيل ونوع الجهاز والموديل إن أمكن، مع وصف العطل ووقت ظهوره وأي رمز خطأ على الشاشة. تساعد هذه المعلومات في فهم البلاغ وتوجيه الفني المناسب."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا أفعل إذا ظهر كود خطأ على شاشة الغسالة أو التكييف؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "دوّن رمز الخطأ كما يظهر تمامًا وصوّر الشاشة إن أمكن، ثم أرسل الرمز مع موديل الجهاز عند الحجز. تختلف دلالة الرموز بين الموديلات، لذلك لا تعتمد على تفسير عام قبل مطابقة الرمز مع دليل الجهاز."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا لا تسحب غسالة يونيون اير المياه؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قد يرتبط ذلك بانقطاع المياه أو غلق المحبس أو انسداد فلتر مدخل المياه أو مشكلة في صمام الدخول. تحقق من فتح المحبس ووصول المياه دون فك الأجزاء الكهربائية أو الداخلية، وإذا استمرت المشكلة اطلب فحصًا فنيًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا لا تصرف غسالة يونيون اير المياه بعد انتهاء الغسيل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "من الأسباب المحتملة انسداد فلتر الطلمبة أو خرطوم الصرف أو وجود التواء بالخرطوم أو مشكلة في طلمبة الطرد. افصل الكهرباء قبل أي فحص خارجي آمن، ولا تفتح أجزاء الجهاز إذا كان هناك تسريب أو مياه قرب التوصيلات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما أسباب ضعف تبريد ثلاجة أو ديب فريزر يونيون اير؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قد يكون السبب عدم إحكام غلق الباب أو انسداد فتحات توزيع الهواء أو تراكم الثلج أو خللًا في أحد مكونات دورة التبريد. تأكد من غلق الباب وعدم حجب فتحات الهواء، واطلب فحصًا إذا استمر ضعف التبريد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا يخرج التكييف هواءً غير بارد أو يسرّب مياه؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قد ينتج ضعف التبريد عن اتساخ الفلاتر أو مشكلة في تدفق الهواء أو أحد مكونات دائرة التبريد، بينما قد يرتبط تسريب المياه بانسداد مسار التصريف أو تركيب الوحدة. نظّف الفلاتر القابلة للإزالة حسب دليل الجهاز، واترك فحص الدائرة للفني."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما احتياطات السلامة قبل وصول فني صيانة يونيون اير؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أوقف الجهاز إذا ظهر دخان أو شرر أو رائحة احتراق أو تسريب غير طبيعي. عند الاشتباه في تسرب غاز، أغلق مصدر الغاز إذا أمكن بأمان، وافتح النوافذ، ولا تشغّل مفاتيح الكهرباء أو اللهب. لا تفك الجهاز بنفسك."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://unionaire-center.maintenance-eg.net/#website",
+      "url": "https://unionaire-center.maintenance-eg.net/",
+      "name": "Unionaire center - مركز صيانة يونيون اير",
+      "inLanguage": "ar-EG",
+      "publisher": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://unionaire-center.maintenance-eg.net/#webpage",
+      "url": "https://unionaire-center.maintenance-eg.net/",
+      "name": "صيانة يونيون اير القاهرة والجيزة",
+      "inLanguage": "ar-EG",
+      "isPartOf": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#website"
+      },
+      "about": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      },
+      "mainEntity": {
+        "@id": "https://unionaire-center.maintenance-eg.net/#business"
+      }
+    }
+  ]
+}
+
   </script>
 
   <style>
@@ -1184,53 +1268,83 @@
 
       <div class="map-frame-box">
         <iframe
-          title="خريطة تغطية مركز صيانة يونيون اير القاهرة والجيزة"
-          src="https://www.openstreetmap.org/export/embed.html?bbox=31.1800%2C29.9600%2C31.4800%2C30.1600&amp;layer=mapnik&amp;marker=30.0755286%2C31.3465753"
-          loading="lazy">
+          title="خريطة موقع ونطاق خدمة مركز صيانة يونيون اير بالقاهرة والجيزة"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3124.4695881362277!2d31.346575299999998!3d30.075528600000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583f42121eb87d%3A0x415cdaf085007b5d!2z2YXYsdmD2LIg2LXZitin2YbYqSDZitmI2YbZitmI2YYg2KfZitix!5e1!3m2!1sen!2seg!4v1796481364012!5m2!1sen!2seg"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin">
         </iframe>
       </div>
     </section>
 
     <!-- FAQ Section -->
-    <section class="faq-section">
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
       <div class="section-title">
-        <h2>الأسئلة الشائعة حول الصيانة المنزلية</h2>
-        <p>إجابات واضحة لأكثر الاستفسارات تكراراً من عملائنا</p>
+        <h2 id="faq-title">الأسئلة الشائعة عن صيانة أجهزة يونيون اير في القاهرة والجيزة</h2>
+        <p>إجابات مباشرة عن الحجز والتغطية والأعطال الشائعة والتكلفة والسلامة</p>
       </div>
-
       <div class="faq-item">
-        <h3>كيف أحجز زيارة صيانة منزلية لأجهزة يونيون اير؟</h3>
-        <p>اتصل على 01130154926 أو أرسل نموذج طلب الصيانة في الصفحة، وسيتواصل معك فريق التنسيق لتأكيد الموعد حسب عنوانك وتوافر الفنيين.</p>
+        <h3>1. كيف أحجز صيانة منزلية لأجهزة يونيون اير في القاهرة أو الجيزة؟</h3>
+        <p>اتصل على 01130154926 أو أرسل رسالة واتساب إلى 01156174546، أو استخدم نموذج الحجز في الصفحة. اذكر نوع الجهاز والموديل والمنطقة ووصف العطل، وسيتم التواصل معك لمراجعة الطلب وتأكيد الموعد وفق توافر الفنيين.</p>
       </div>
-
       <div class="faq-item">
-        <h3>ما الأجهزة التي تشملها خدمة الصيانة المنزلية؟</h3>
-        <p>نستقبل بلاغات غسالات وثلاجات وديب فريزر وتكييفات وبوتاجازات وميكروويف وسخانات وشاشات يونيون اير، ويحدد نوع التدخل بعد معرفة الموديل وفحص العطل.</p>
+        <h3>2. ما الأجهزة التي يمكن طلب فحصها وصيانتها؟</h3>
+        <p>تستقبل الصفحة طلبات فحص الغسالات والثلاجات والديب فريزر والتكييفات والبوتاجازات والأفران والميكروويف والسخانات والشاشات من يونيون اير. يحدد نطاق الإصلاح بعد معرفة موديل الجهاز وطبيعة المشكلة.</p>
       </div>
-
       <div class="faq-item">
-        <h3>هل تغطي الزيارات المنزلية مختلف مناطق القاهرة والجيزة؟</h3>
-        <p>نعم، نستقبل البلاغات من أحياء ومناطق القاهرة والجيزة، ويؤكد توافر الزيارة وموعد الوصول حسب العنوان.</p>
+        <h3>3. هل تتوفر خدمة صيانة يونيون اير في جميع مناطق القاهرة والجيزة؟</h3>
+        <p>نستقبل طلبات من مناطق وأحياء القاهرة والجيزة، لكن توافر الزيارة يختلف حسب العنوان وجدول الفنيين. أرسل اسم المنطقة والشارع عند الحجز لتأكيد إمكانية الخدمة.</p>
       </div>
-
       <div class="faq-item">
-        <h3>هل يتم الإصلاح داخل المنزل بدون نقل الجهاز؟</h3>
-        <p>نعم، تتم المعاينة والفحص واستبدال قطع الغيار التالفة في المنزل قدر الإمكان دون نقل الجهاز، ويتفق مع العميل على الإجراء المناسب بعد الفحص.</p>
+        <h3>4. هل يمكن إصلاح جهاز يونيون اير في المنزل دون نقله؟</h3>
+        <p>تتم المعاينة والتشخيص في المنزل، ويمكن تنفيذ الإصلاح بالموقع عندما تسمح طبيعة العطل وتوافر الجزء المطلوب بذلك. إذا احتاجت الحالة إلى إجراء خارج المنزل، يتم توضيح ذلك للعميل قبل اتخاذ أي خطوة.</p>
       </div>
-
       <div class="faq-item">
-        <h3>كم يستغرق وصول الفني بعد تسجيل البلاغ؟</h3>
-        <p>يحدد الموعد بالتنسيق معك حسب موقعك وتوافر الفنيين، وغالباً ما تكون الزيارات خلال نفس اليوم أو خلال 24 ساعة حسب الجاهزية.</p>
+        <h3>5. كم يستغرق وصول فني الصيانة بعد تسجيل البلاغ؟</h3>
+        <p>يتم تحديد موعد الزيارة بالتنسيق مع العميل وفق المنطقة وجدول الفنيين. لا يمكن ضمان الوصول في نفس اليوم أو خلال مدة ثابتة قبل مراجعة العنوان وتأكيد الموعد.</p>
       </div>
-
       <div class="faq-item">
-        <h3>كيف أعرف تكلفة الفحص والإصلاح؟</h3>
-        <p>استفسر عن رسوم المعاينة عند الحجز، وتحدد تكلفة الإصلاح والقطع المطلوبة بعد فحص الجهاز ويتفق عليها قبل بدء التنفيذ.</p>
+        <h3>6. ما مواعيد استقبال طلبات الصيانة؟</h3>
+        <p>توضح الصفحة استقبال البلاغات يوميًا من الساعة 9 صباحًا حتى 1 صباحًا. أما موعد الزيارة الفعلية فيتم تأكيده عند التنسيق حسب توافر الفنيين.</p>
       </div>
-
       <div class="faq-item">
-        <h3>ما الذي يستلمه العميل بعد إتمام الإصلاح؟</h3>
-        <p>يحصل العميل على فاتورة وتقرير فحص مكتوب يوضح الأعمال المنفذة والقطع المستبدلة، مع تسليم القطع القديمة التالفة عند طلبها.</p>
+        <h3>7. كيف يتم تحديد تكلفة فحص وإصلاح جهاز يونيون اير؟</h3>
+        <p>تختلف التكلفة حسب نوع الجهاز والموديل والعطل والأجزاء المطلوبة. يُنصح بالاستفسار عن رسوم المعاينة، وطلب شرح تكلفة الإصلاح والقطع قبل الموافقة على بدء العمل.</p>
+      </div>
+      <div class="faq-item">
+        <h3>8. هل أحصل على تقرير أو فاتورة بعد إتمام الإصلاح؟</h3>
+        <p>بحسب إجراءات الخدمة الموضحة في الصفحة، يستلم العميل فاتورة وتقرير فحص يوضح الأعمال المنفذة والقطع التي تم استبدالها. اطلب توضيح تفاصيل المستندات عند تأكيد الحجز.</p>
+      </div>
+      <div class="faq-item">
+        <h3>9. ما المعلومات المطلوبة عند تسجيل بلاغ صيانة؟</h3>
+        <p>جهّز الاسم ورقم الهاتف والعنوان بالتفصيل ونوع الجهاز والموديل إن أمكن، مع وصف العطل ووقت ظهوره وأي رمز خطأ على الشاشة. تساعد هذه المعلومات في فهم البلاغ وتوجيه الفني المناسب.</p>
+      </div>
+      <div class="faq-item">
+        <h3>10. ماذا أفعل إذا ظهر كود خطأ على شاشة الغسالة أو التكييف؟</h3>
+        <p>دوّن رمز الخطأ كما يظهر تمامًا وصوّر الشاشة إن أمكن، ثم أرسل الرمز مع موديل الجهاز عند الحجز. تختلف دلالة الرموز بين الموديلات، لذلك لا تعتمد على تفسير عام قبل مطابقة الرمز مع دليل الجهاز.</p>
+      </div>
+      <div class="faq-item">
+        <h3>11. لماذا لا تسحب غسالة يونيون اير المياه؟</h3>
+        <p>قد يرتبط ذلك بانقطاع المياه أو غلق المحبس أو انسداد فلتر مدخل المياه أو مشكلة في صمام الدخول. تحقق من فتح المحبس ووصول المياه دون فك الأجزاء الكهربائية أو الداخلية، وإذا استمرت المشكلة اطلب فحصًا فنيًا.</p>
+      </div>
+      <div class="faq-item">
+        <h3>12. لماذا لا تصرف غسالة يونيون اير المياه بعد انتهاء الغسيل؟</h3>
+        <p>من الأسباب المحتملة انسداد فلتر الطلمبة أو خرطوم الصرف أو وجود التواء بالخرطوم أو مشكلة في طلمبة الطرد. افصل الكهرباء قبل أي فحص خارجي آمن، ولا تفتح أجزاء الجهاز إذا كان هناك تسريب أو مياه قرب التوصيلات.</p>
+      </div>
+      <div class="faq-item">
+        <h3>13. ما أسباب ضعف تبريد ثلاجة أو ديب فريزر يونيون اير؟</h3>
+        <p>قد يكون السبب عدم إحكام غلق الباب أو انسداد فتحات توزيع الهواء أو تراكم الثلج أو خللًا في أحد مكونات دورة التبريد. تأكد من غلق الباب وعدم حجب فتحات الهواء، واطلب فحصًا إذا استمر ضعف التبريد.</p>
+      </div>
+      <div class="faq-item">
+        <h3>14. لماذا يخرج التكييف هواءً غير بارد أو يسرّب مياه؟</h3>
+        <p>قد ينتج ضعف التبريد عن اتساخ الفلاتر أو مشكلة في تدفق الهواء أو أحد مكونات دائرة التبريد، بينما قد يرتبط تسريب المياه بانسداد مسار التصريف أو تركيب الوحدة. نظّف الفلاتر القابلة للإزالة حسب دليل الجهاز، واترك فحص الدائرة للفني.</p>
+      </div>
+      <div class="faq-item">
+        <h3>15. ما احتياطات السلامة قبل وصول فني صيانة يونيون اير؟</h3>
+        <p>أوقف الجهاز إذا ظهر دخان أو شرر أو رائحة احتراق أو تسريب غير طبيعي. عند الاشتباه في تسرب غاز، أغلق مصدر الغاز إذا أمكن بأمان، وافتح النوافذ، ولا تشغّل مفاتيح الكهرباء أو اللهب. لا تفك الجهاز بنفسك.</p>
       </div>
     </section>
 
