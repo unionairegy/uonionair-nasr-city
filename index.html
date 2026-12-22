@@ -980,6 +980,126 @@
       border-top: 1px solid rgba(255,255,255,0.1);
       padding-top: 0.8rem;
     }
+
+    /* Customer reviews — responsive 3 + 2 card layout */
+    .customer-reviews {
+      margin: 3.5rem 0;
+      padding: 2rem 1.8rem;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.03);
+      scroll-margin-top: 100px;
+    }
+    .customer-reviews .review-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.15rem;
+    }
+    .customer-reviews .review-score {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .65rem;
+    }
+    .customer-reviews .review-score strong {
+      font-size: 1.75rem;
+      line-height: 1;
+      color: var(--secondary);
+    }
+    .customer-reviews .review-stars {
+      color: #a15c00;
+      font-size: 1.2rem;
+      line-height: 1.35;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+    .customer-reviews .review-caption {
+      color: #475569;
+      font-size: .88rem;
+    }
+    .customer-reviews .review-map-link {
+      color: var(--primary-dark);
+      font-weight: 750;
+      font-size: .95rem;
+      text-underline-offset: 4px;
+    }
+    .customer-reviews .reviews-viewport {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 1rem;
+      padding: .25rem .15rem .5rem;
+    }
+    .customer-reviews .review-card {
+      flex: 0 0 calc((100% - 2rem) / 3);
+      min-width: 0;
+      min-height: 175px;
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.15rem;
+      box-shadow: 0 3px 12px rgba(15,23,42,.05);
+    }
+    .customer-reviews .review-person {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      min-width: 0;
+    }
+    .customer-reviews .review-avatar {
+      display: grid;
+      place-items: center;
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: .86rem;
+    }
+    .customer-reviews .review-person strong {
+      font-size: .96rem;
+      color: var(--secondary);
+      overflow-wrap: anywhere;
+    }
+    .customer-reviews .review-person .review-caption { margin: 0; }
+    .customer-reviews .review-text {
+      margin: 0;
+      color: var(--text-main);
+      font-size: .96rem;
+      overflow-wrap: anywhere;
+      white-space: pre-line;
+    }
+    .customer-reviews .review-navigation {
+      margin-top: .75rem;
+      text-align: center;
+    }
+    .customer-reviews :is(button,a,[tabindex]):focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 3px;
+    }
+    @media (max-width: 900px) {
+      .customer-reviews .review-card { flex-basis: calc((100% - 1rem) / 2); }
+    }
+    @media (max-width: 600px) {
+      .customer-reviews { padding: 1.4rem 1rem; }
+      .customer-reviews .review-card { flex-basis: 100%; }
+      .customer-reviews .review-summary { padding: .9rem; }
+    }
+
   </style>
 </head>
 <body>
@@ -1172,6 +1292,83 @@
           <h4>🧾 إجراءات الفحص والتسليم</h4>
           <p>فحص شامل بالمنزل، توضيح التكلفة قبل الإصلاح، قطع غيار مطابقة، وتسليم فاتورة وتقرير فحص مكتوب.</p>
         </div>
+      </div>
+    </section>
+
+
+    <!-- Customer Reviews Section: public Google Maps review excerpts -->
+    <section id="customer-reviews-section" class="customer-reviews" aria-labelledby="customer-reviews-title">
+      <div class="section-title">
+        <h2 id="customer-reviews-title">تقييمات وآراء عملاء مركز صيانة يونيون اير</h2>
+      </div>
+      <div class="review-summary">
+        <div class="review-score">
+          <strong dir="ltr">5.0</strong>
+          <span class="review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</span>
+          <span class="review-caption">من 8 مراجعات على خرائط Google</span>
+        </div>
+        <a class="review-map-link" href="https://maps.app.goo.gl/snLM5Www94FoLzxs9" target="_blank" rel="noopener noreferrer">عرض جميع المراجعات على Google ←</a>
+      </div>
+      <div class="reviews-viewport" id="customer-reviews-track" aria-label="مقتطفات مراجعات العملاء">
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar" aria-hidden="true" dir="ltr">AA</span>
+              <div>
+                <strong dir="auto">Ahmed Abu Elkhier</strong>
+                <p class="review-caption">مراجعة على Google Maps</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+            <p class="review-text">مركز صيانه ممتاز
+الف شكر</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar" aria-hidden="true" dir="ltr">MF</span>
+              <div>
+                <strong dir="auto">Mohamed Fouad</strong>
+                <p class="review-caption">مراجعة على Google Maps</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+            <p class="review-text">مركز صيانه محترم…</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar" aria-hidden="true" dir="ltr">MA</span>
+              <div>
+                <strong dir="auto">Mohamed Atef</strong>
+                <p class="review-caption">مراجعة على Google Maps</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+            <p class="review-text">شركه محترمه جدا مواعيد ممتازه…</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar" aria-hidden="true" dir="ltr">OF</span>
+              <div>
+                <strong dir="auto">omar fouad</strong>
+                <p class="review-caption">مراجعة على Google Maps</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+            <p class="review-text">سرعة في الأداء…</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar" aria-hidden="true" dir="ltr">HO</span>
+              <div>
+                <strong dir="auto">Hoda Omar</strong>
+                <p class="review-caption">مراجعة على Google Maps</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+            <p class="review-text">صيانه يونيون محترمه الف شكر</p>
+          </article>
+      </div>
+      <div class="review-navigation">
+        <span class="review-caption">5 مقتطفات من المراجعات المتاحة • تم الاطلاع في 22 ديسمبر 2026</span>
       </div>
     </section>
 
@@ -1391,6 +1588,7 @@
       window.open('https://wa.me/201156174546?text=' + msg, '_blank', 'noopener');
     });
   </script>
+
 
 </body>
 </html>
